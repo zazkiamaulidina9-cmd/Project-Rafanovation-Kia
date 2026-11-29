@@ -1,0 +1,129 @@
+    <!DOCTYPE html>
+    <html lang="id">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Menu - Pisang Nugget Lumer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+        theme: {
+            extend: {
+            fontFamily: { sans: ['"Plus Jakarta Sans"', 'sans-serif'] },
+            colors: { brand: { 400: '#ff8fa3', 500: '#f76a87', 600: '#e04164' } }
+            }
+        }
+        }
+    </script>
+    </head>
+    <body class="bg-[#FFF9FA] text-[#2B2D42] font-sans min-h-screen pb-28">
+    <div class="max-w-md mx-auto min-h-screen bg-[#FFF9FA] shadow-xl relative">
+        
+        <!-- Top Floating Actions -->
+        <div class="absolute top-4 left-4 right-4 z-20 flex items-center justify-between">
+        <a href="index.html" class="w-9 h-9 rounded-full bg-white/80 backdrop-blur-md flex items-center justify-center text-gray-800 shadow-sm hover:bg-white">
+            <i data-lucide="chevron-left" class="w-5 h-5"></i>
+        </a>
+        <div class="flex items-center gap-2">
+            <button class="w-9 h-9 rounded-full bg-white/80 backdrop-blur-md flex items-center justify-center text-gray-800 shadow-sm hover:bg-white">
+            <i data-lucide="share-2" class="w-4 h-4"></i>
+            </button>
+            <button class="w-9 h-9 rounded-full bg-white/80 backdrop-blur-md flex items-center justify-center text-brand-500 shadow-sm hover:bg-white">
+            <i data-lucide="heart" class="w-4 h-4 fill-brand-500"></i>
+            </button>
+        </div>
+        </div>
+
+        <!-- Product Image -->
+        <div class="relative w-full h-72 bg-pink-100">
+        <img src="https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?auto=format&fit=crop&w=800&q=80" alt="Pisang Nugget" class="w-full h-full object-cover" />
+        <span class="absolute bottom-3 left-4 px-2.5 py-1 bg-emerald-500 text-white text-[11px] font-bold rounded-lg shadow-sm">
+            ● Ready Stock (Kantin Bu Sri FST)
+        </span>
+        </div>
+
+        <!-- Content Details -->
+        <main class="px-5 pt-4 space-y-5">
+        <div>
+            <div class="flex items-center justify-between">
+            <h2 class="text-xl font-extrabold text-gray-900">Pisang Nugget Lumer</h2>
+            <span class="text-xs font-bold text-gray-800 bg-pink-100 px-2 py-0.5 rounded-md">⭐ 4.9 (128)</span>
+            </div>
+            <div class="flex items-center gap-2 mt-1">
+            <span class="text-lg font-black text-brand-500">Rp 15.000</span>
+            <span class="text-xs text-gray-400 line-through">Rp 18.000</span>
+            <span class="text-[10px] font-bold text-rose-600 bg-rose-50 px-1.5 py-0.5 rounded">Diskon 17%</span>
+            </div>
+            <p class="text-xs text-gray-600 mt-2 leading-relaxed">
+            Pisang kepok manis berbalut tepung crispy renyah keemasan, disiram lelehan cokelat Belgia pekat melimpah dan taburan meses pelangi. Camilan favorit mahasiswa saat jeda kuliah!
+            </p>
+        </div>
+
+        <!-- Pilihan Rasa (Wajib) -->
+        <div class="space-y-2">
+            <div class="flex items-center justify-between">
+            <h4 class="text-xs font-bold text-gray-900">Pilihan Rasa</h4>
+            <span class="text-[10px] font-bold text-brand-500 bg-pink-50 px-2 py-0.5 rounded">WAJIB</span>
+            </div>
+            <div class="grid grid-cols-2 gap-2 text-xs">
+            <label class="p-3 border border-brand-400 bg-brand-50/50 rounded-xl font-semibold text-brand-600 flex items-center justify-between cursor-pointer">
+                <span>Double Chocolate</span>
+                <input type="radio" name="flavor" checked class="accent-brand-500" />
+            </label>
+            <label class="p-3 border border-gray-200 bg-white rounded-xl font-medium text-gray-700 flex items-center justify-between cursor-pointer">
+                <span>Choco Keju (+2k)</span>
+                <input type="radio" name="flavor" class="accent-brand-500" />
+            </label>
+            <label class="p-3 border border-gray-200 bg-white rounded-xl font-medium text-gray-700 flex items-center justify-between cursor-pointer">
+                <span>Matcha Glaze</span>
+                <input type="radio" name="flavor" class="accent-brand-500" />
+            </label>
+            <label class="p-3 border border-gray-200 bg-white rounded-xl font-medium text-gray-700 flex items-center justify-between cursor-pointer">
+                <span>Tiramisu</span>
+                <input type="radio" name="flavor" class="accent-brand-500" />
+            </label>
+            </div>
+        </div>
+
+        <!-- Extra Topping (Opsional) -->
+        <div class="space-y-2">
+            <h4 class="text-xs font-bold text-gray-900">Extra Topping (Opsional)</h4>
+            <div class="space-y-1.5 text-xs">
+            <label class="flex items-center justify-between p-2.5 bg-white border border-gray-100 rounded-xl cursor-pointer">
+                <span class="text-gray-700">+ Keju Parut Melimpah</span>
+                <span class="font-bold text-brand-500">+Rp 2.000</span>
+            </label>
+            <label class="flex items-center justify-between p-2.5 bg-white border border-gray-100 rounded-xl cursor-pointer">
+                <span class="text-gray-700">+ Oreo Crumb Gurih</span>
+                <span class="font-bold text-brand-500">+Rp 2.000</span>
+            </label>
+            </div>
+        </div>
+
+        <!-- Catatan untuk Penjual -->
+        <div class="space-y-1.5">
+            <h4 class="text-xs font-bold text-gray-900">Catatan untuk Penjual</h4>
+            <input type="text" placeholder="Contoh: Saus cokelat dipisah ya kak..." class="w-full p-3 bg-white border border-pink-100 rounded-xl text-xs placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-brand-400" />
+        </div>
+
+        </main>
+
+        <!-- Sticky Bottom Bar -->
+        <div class="fixed bottom-0 left-0 right-0 z-40 bg-white border-t border-pink-100 p-4 max-w-md mx-auto flex items-center gap-3">
+        <div class="flex items-center border border-gray-200 rounded-xl p-1 bg-gray-50">
+            <button class="w-8 h-8 rounded-lg bg-white shadow-xs font-bold text-gray-700">-</button>
+            <span class="w-8 text-center text-xs font-bold text-gray-900">1</span>
+            <button class="w-8 h-8 rounded-lg bg-white shadow-xs font-bold text-brand-500">+</button>
+        </div>
+        <a href="cart.html" class="flex-1 py-3.5 bg-brand-500 hover:bg-brand-600 text-white rounded-xl font-bold text-xs text-center shadow-md transition transform active:scale-95 flex items-center justify-center gap-2">
+            <i data-lucide="shopping-bag" class="w-4 h-4"></i>
+            <span>Tambah ke Keranjang • Rp 15.000</span>
+        </a>
+        </div>
+
+    </div>
+    <script>lucide.createIcons();</script>
+    </body>
+    </html>

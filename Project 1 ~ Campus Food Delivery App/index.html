@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kantin Kampus - Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+    tailwind.config = {
+        theme: {
+            extend: {
+            fontFamily: {
+                sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            },
+            colors: {
+                brand: {
+                50: '#fff0f3',
+                100: '#ffe3e8',
+                200: '#ffccd5',
+                300: '#ffa3b5',
+                400: '#ff8fa3',
+                500: '#f76a87',
+                600: '#e04164',
+                },
+                surface: {
+                bg: '#FFF9FA',
+                card: '#FFFFFF',
+                dark: '#2B2D42',
+                }
+            }
+            }
+        }
+        }
+    </script>
+</head>
+<body class="bg-surface-bg text-surface-dark font-sans antialiased min-h-screen pb-28">
+
+    <!-- Mobile Container Wrapper -->
+    <div class="max-w-md mx-auto min-h-screen bg-surface-bg relative shadow-xl">
+
+        <!-- Top App Bar -->
+        <header class="sticky top-0 z-30 bg-white/90 backdrop-blur-md px-5 py-4 border-b border-pink-100 flex items-center justify-between">
+        <div class="flex items-center gap-2">
+            <div class="w-9 h-9 rounded-xl bg-gradient-to-tr from-brand-400 to-pink-300 flex items-center justify-center text-white shadow-sm font-bold text-lg">
+            🍱
+            </div>
+            <div>
+            <h1 class="font-bold text-base text-gray-900 leading-tight">Kantin Kampus</h1>
+            <p class="text-xs text-brand-500 font-medium">Layanan Jajan Cepat Mahasiswa</p>
+            </div>
+        </div>
+        <div class="flex items-center gap-3">
+            <button class="relative p-2 rounded-full hover:bg-pink-50 transition">
+            <i data-lucide="bell" class="w-5 h-5 text-gray-700"></i>
+            <span class="absolute top-1.5 right-1.5 w-2 h-2 bg-brand-500 rounded-full ring-2 ring-white"></span>
+            </button>
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&h=120&q=80" alt="Avatar" class="w-9 h-9 rounded-full object-cover border-2 border-brand-400 shadow-sm" />
+        </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="px-5 pt-4 space-y-5">
+
+        <!-- Greeting & Campus Location -->
+        <section class="space-y-2">
+            <div class="flex items-center justify-between">
+            <div>
+                <h2 class="text-xl font-extrabold text-gray-900 flex items-center gap-1.5">
+                Halo, Mahasiswa! <span class="text-xl">👋</span>
+                </h2>
+                <p class="text-xs text-gray-500">Mau jajan apa di kampus hari ini?</p>
+            </div>
+            <a href="cart.html" class="w-10 h-10 rounded-2xl bg-pink-100 text-brand-600 flex items-center justify-center hover:bg-brand-400 hover:text-white transition">
+                <i data-lucide="shopping-bag" class="w-5 h-5"></i>
+            </a>
+            </div>
+
+            <!-- Location Dropdown Button -->
+            <button class="w-full flex items-center justify-between px-3.5 py-2.5 bg-white border border-pink-100 rounded-xl shadow-xs text-xs font-medium text-gray-700 hover:border-brand-400 transition">
+            <div class="flex items-center gap-2 truncate">
+                <i data-lucide="map-pin" class="w-4 h-4 text-brand-500 shrink-0"></i>
+                <span class="truncate">Area Kampus: <strong class="text-gray-900">Gedung FST / R. Kuliah 3.2</strong></span>
+            </div>
+            <i data-lucide="chevron-down" class="w-4 h-4 text-gray-400 shrink-0"></i>
+            </button>
+        </section>
+
+        <!-- Search Bar -->
+        <div class="relative">
+            <i data-lucide="search" class="w-4 h-4 text-gray-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+            <input 
+            type="text" 
+            placeholder="Cari pisang nugget, kopi susu, dimsum..." 
+            class="w-full pl-10 pr-10 py-3 bg-white border border-pink-100 rounded-2xl text-xs placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-brand-400 focus:border-transparent transition shadow-xs"
+            />
+            <button class="absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-brand-500">
+            <i data-lucide="sliders-horizontal" class="w-4 h-4"></i>
+            </button>
+        </div>
+
+        <!-- Promo Banner -->
+        <div class="p-4 rounded-2xl bg-gradient-to-r from-brand-100 via-pink-100 to-rose-50 border border-pink-200 shadow-sm relative overflow-hidden flex items-center justify-between">
+            <div class="relative z-10 max-w-[65%] space-y-1">
+            <span class="inline-block px-2 py-0.5 bg-brand-400 text-white text-[10px] font-bold rounded-md tracking-wider uppercase">Promo Kampus</span>
+            <h3 class="text-sm font-extrabold text-gray-900 leading-tight">Paket Hemat Jajan Kuliah - Diskon 20%</h3>
+            <p class="text-[11px] text-gray-600">Klaim kupon jajan hemat akhir bulan!</p>
+            <button class="mt-2 px-3 py-1.5 bg-brand-500 text-white rounded-lg text-xs font-semibold hover:bg-brand-600 transition shadow-xs">
+                Klaim Diskon
+            </button>
+            </div>
+            <div class="text-5xl opacity-80 pr-2 select-none">🎁</div>
+        </div>
+
+        <!-- Category Filter Pills -->
+        <div class="flex items-center gap-2 overflow-x-auto no-scrollbar py-1">
+            <button class="px-4 py-2 rounded-xl text-xs font-bold bg-brand-400 text-white shadow-xs shrink-0 flex items-center gap-1.5">
+            <span>🍜</span> Semua
+            </button>
+            <button class="px-4 py-2 rounded-xl text-xs font-semibold bg-white border border-pink-100 text-gray-600 hover:border-brand-400 hover:text-brand-500 shrink-0 flex items-center gap-1.5 transition">
+            <span>🍪</span> Snack Ringan
+            </button>
+            <button class="px-4 py-2 rounded-xl text-xs font-semibold bg-white border border-pink-100 text-gray-600 hover:border-brand-400 hover:text-brand-500 shrink-0 flex items-center gap-1.5 transition">
+            <span>🧋</span> Minuman
+            </button>
+            <button class="px-4 py-2 rounded-xl text-xs font-semibold bg-white border border-pink-100 text-gray-600 hover:border-brand-400 hover:text-brand-500 shrink-0 flex items-center gap-1.5 transition">
+            <span>🍱</span> Pre-Order
+            </button>
+        </div>
+
+        <!-- Section Title -->
+        <div class="flex items-center justify-between pt-1">
+            <h3 class="text-sm font-bold text-gray-900 flex items-center gap-1.5">
+            Menu Terfavorit Kampus <span class="text-xs">🔥</span>
+            </h3>
+            <a href="#" class="text-xs font-semibold text-brand-500 hover:underline">Lihat Semua</a>
+        </div>
+
+        <!-- 2-Column Menu Grid (Clickable to Details) -->
+        <div class="grid grid-cols-2 gap-3.5">
+
+            <!-- Card 1: Pisang Nugget -->
+            <a href="detail-pisang.html" class="group bg-white rounded-2xl border border-pink-100 p-3 shadow-xs hover:shadow-md hover:border-brand-300 transition flex flex-col justify-between">
+            <div>
+                <div class="relative w-full aspect-square rounded-xl overflow-hidden mb-2 bg-pink-50">
+                <img src="https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?auto=format&fit=crop&w=600&q=80" alt="Pisang Nugget Lumer" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+                <span class="absolute top-2 left-2 bg-white/90 backdrop-blur-xs text-[10px] font-bold text-gray-800 px-2 py-0.5 rounded-md flex items-center gap-1 shadow-xs">
+                    ⭐ 4.9
+                </span>
+                </div>
+                <h4 class="font-bold text-xs text-gray-900 group-hover:text-brand-500 transition line-clamp-1">Pisang Nugget Lumer</h4>
+                <p class="text-[11px] text-gray-500 line-clamp-1">Kantin Bu Sri (FST Lt. 1)</p>
+            </div>
+            <div class="flex items-center justify-between mt-3">
+                <div>
+                <span class="text-xs font-extrabold text-brand-500">Rp 15.000</span>
+                <span class="text-[10px] text-gray-400 line-through block">Rp 18.000</span>
+                </div>
+                <span class="w-7 h-7 rounded-lg bg-pink-50 text-brand-500 flex items-center justify-center font-bold text-sm group-hover:bg-brand-400 group-hover:text-white transition">+</span>
+            </div>
+            </a>
+
+            <!-- Card 2: Es Kopi Susu -->
+            <a href="detail-kopi.html" class="group bg-white rounded-2xl border border-pink-100 p-3 shadow-xs hover:shadow-md hover:border-brand-300 transition flex flex-col justify-between">
+            <div>
+                <div class="relative w-full aspect-square rounded-xl overflow-hidden mb-2 bg-pink-50">
+                <img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=600&q=80" alt="Es Kopi Susu Gula Aren" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+                <span class="absolute top-2 left-2 bg-white/90 backdrop-blur-xs text-[10px] font-bold text-gray-800 px-2 py-0.5 rounded-md flex items-center gap-1 shadow-xs">
+                    ⭐ 4.8
+                </span>
+                </div>
+                <h4 class="font-bold text-xs text-gray-900 group-hover:text-brand-500 transition line-clamp-1">Es Kopi Susu Aren</h4>
+                <p class="text-[11px] text-gray-500 line-clamp-1">Kantin Kopi Kita</p>
+            </div>
+            <div class="flex items-center justify-between mt-3">
+                <div>
+                <span class="text-xs font-extrabold text-brand-500">Rp 12.000</span>
+                <span class="text-[10px] text-gray-400 line-through block">Rp 15.000</span>
+                </div>
+                <span class="w-7 h-7 rounded-lg bg-pink-50 text-brand-500 flex items-center justify-center font-bold text-sm group-hover:bg-brand-400 group-hover:text-white transition">+</span>
+            </div>
+            </a>
+
+            <!-- Card 3: Dimsum Mentai -->
+            <a href="detail-dimsum.html" class="group bg-white rounded-2xl border border-pink-100 p-3 shadow-xs hover:shadow-md hover:border-brand-300 transition flex flex-col justify-between">
+            <div>
+                <div class="relative w-full aspect-square rounded-xl overflow-hidden mb-2 bg-pink-50">
+                <img src="https://images.unsplash.com/photo-1496116218417-1a781b1c416c?auto=format&fit=crop&w=600&q=80" alt="Dimsum Mentai" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+                <span class="absolute top-2 left-2 bg-white/90 backdrop-blur-xs text-[10px] font-bold text-gray-800 px-2 py-0.5 rounded-md flex items-center gap-1 shadow-xs">
+                    ⭐ 4.9
+                </span>
+                </div>
+                <h4 class="font-bold text-xs text-gray-900 group-hover:text-brand-500 transition line-clamp-1">Dimsum Mentai (4 pcs)</h4>
+                <p class="text-[11px] text-gray-500 line-clamp-1">Kantin Dimsum Nyonya</p>
+            </div>
+            <div class="flex items-center justify-between mt-3">
+                <div>
+                <span class="text-xs font-extrabold text-brand-500">Rp 18.000</span>
+                <span class="text-[10px] text-gray-400 line-through block">Rp 22.000</span>
+                </div>
+                <span class="w-7 h-7 rounded-lg bg-pink-50 text-brand-500 flex items-center justify-center font-bold text-sm group-hover:bg-brand-400 group-hover:text-white transition">+</span>
+            </div>
+            </a>
+
+            <!-- Card 4: Matcha Latte -->
+            <a href="detail-matcha.html" class="group bg-white rounded-2xl border border-pink-100 p-3 shadow-xs hover:shadow-md hover:border-brand-300 transition flex flex-col justify-between">
+            <div>
+                <div class="relative w-full aspect-square rounded-xl overflow-hidden mb-2 bg-pink-50">
+                <img src="https://images.unsplash.com/photo-1536256263959-770b48d82b0a?auto=format&fit=crop&w=600&q=80" alt="Matcha Latte" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+                <span class="absolute top-2 left-2 bg-white/90 backdrop-blur-xs text-[10px] font-bold text-gray-800 px-2 py-0.5 rounded-md flex items-center gap-1 shadow-xs">
+                    ⭐ 4.7
+                </span>
+                </div>
+                <h4 class="font-bold text-xs text-gray-900 group-hover:text-brand-500 transition line-clamp-1">Matcha Latte Dingin</h4>
+                <p class="text-[11px] text-gray-500 line-clamp-1">Kantin Kopi Kita</p>
+            </div>
+            <div class="flex items-center justify-between mt-3">
+                <div>
+                <span class="text-xs font-extrabold text-brand-500">Rp 16.000</span>
+                <span class="text-[10px] text-gray-400 line-through block">Rp 20.000</span>
+                </div>
+                <span class="w-7 h-7 rounded-lg bg-pink-50 text-brand-500 flex items-center justify-center font-bold text-sm group-hover:bg-brand-400 group-hover:text-white transition">+</span>
+            </div>
+            </a>
+
+        </div>
+
+        </main>
+
+        <!-- Floating Cart Floating Bar -->
+        <div class="fixed bottom-20 left-0 right-0 z-30 px-5 flex justify-center pointer-events-none">
+        <a href="cart.html" class="pointer-events-auto max-w-sm w-full bg-brand-500 hover:bg-brand-600 text-white px-4 py-3 rounded-2xl shadow-lg flex items-center justify-between transition transform active:scale-95">
+            <div class="flex items-center gap-3">
+            <div class="w-8 h-8 rounded-xl bg-white/20 flex items-center justify-center font-bold text-xs">
+                3
+            </div>
+            <div class="text-left">
+                <p class="text-xs font-semibold leading-tight">3 Item Siap Checkout</p>
+                <p class="text-[11px] text-pink-100">Antar ke Gedung FST</p>
+            </div>
+            </div>
+            <div class="flex items-center gap-1 font-bold text-sm">
+            <span>Rp 45.000</span>
+            <i data-lucide="arrow-right" class="w-4 h-4 ml-1"></i>
+            </div>
+        </a>
+        </div>
+
+        <!-- Fixed Bottom Navigation -->
+        <nav class="fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-md border-t border-pink-100 px-6 py-2.5 max-w-md mx-auto flex items-center justify-between">
+        <a href="index.html" class="flex flex-col items-center gap-1 text-brand-500 font-bold">
+            <i data-lucide="home" class="w-5 h-5"></i>
+            <span class="text-[10px]">Home</span>
+        </a>
+        <a href="cart.html" class="flex flex-col items-center gap-1 text-gray-400 hover:text-brand-500 font-medium transition">
+            <i data-lucide="receipt" class="w-5 h-5"></i>
+            <span class="text-[10px]">Pesanan</span>
+        </a>
+        <a href="#" class="flex flex-col items-center gap-1 text-gray-400 hover:text-brand-500 font-medium transition">
+            <i data-lucide="heart" class="w-5 h-5"></i>
+            <span class="text-[10px]">Favorit</span>
+        </a>
+        <a href="#" class="flex flex-col items-center gap-1 text-gray-400 hover:text-brand-500 font-medium transition">
+            <i data-lucide="user" class="w-5 h-5"></i>
+            <span class="text-[10px]">Profil</span>
+        </a>
+        </nav>
+
+    </div>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

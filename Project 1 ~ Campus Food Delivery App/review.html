@@ -1,0 +1,93 @@
+<DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kantin Kampus - Konfirmasi & Ulasan</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/lucide@latest"></script>
+<script>
+        tailwind.config = {
+        theme: {
+            extend: {
+            fontFamily: { sans: ['"Plus Jakarta Sans"', 'sans-serif'] },
+            colors: { brand: { 400: '#ff8fa3', 500: '#f76a87', 600: '#e04164' } }
+            }
+        }
+        }
+</script>
+</head>
+    <body class="bg-[#FFF9FA] text-[#2B2D42] font-sans min-h-screen pb-12">
+    <div class="max-w-md mx-auto min-h-screen bg-[#FFF9FA] shadow-xl relative px-5 py-6 space-y-5">
+        
+        <!-- Celebratory Card -->
+        <div class="p-6 bg-gradient-to-b from-brand-100 to-pink-50 rounded-3xl border border-pink-200 text-center space-y-2 relative shadow-xs">
+        <div class="w-16 h-16 bg-white rounded-2xl mx-auto flex items-center justify-center text-3xl shadow-sm">
+            🎉
+        </div>
+        <span class="inline-block px-2.5 py-0.5 bg-brand-400 text-white text-[10px] font-bold rounded-md">Kode Antrean #KK-108</span>
+        <h2 class="text-lg font-extrabold text-gray-900">Pesanan Telah Diterima!</h2>
+        <p class="text-xs text-gray-600 max-w-xs mx-auto">Terima kasih sudah jajan di Kantin Kampus! Semoga kuliahmu makin semangat ✨</p>
+        </div>
+
+        <!-- Bukti Serah Terima -->
+        <div class="p-4 bg-white rounded-2xl border border-pink-100 shadow-xs space-y-2">
+        <h4 class="text-xs font-bold text-gray-900 flex items-center justify-between">
+            <span>Bukti Serah Terima</span>
+            <span class="text-emerald-600 text-[10px] bg-emerald-50 px-2 py-0.5 rounded font-bold">Tuntas 100%</span>
+        </h4>
+        <div class="flex items-center gap-3 pt-1">
+            <img src="https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?auto=format&fit=crop&w=150&q=80" alt="Proof" class="w-14 h-14 rounded-xl object-cover shrink-0" />
+            <div class="text-xs space-y-0.5">
+            <p class="font-bold text-gray-900">Gedung FST, Depan Lab Komputer 204</p>
+            <p class="text-gray-500 text-[11px]">Diterima langsung oleh: <strong class="text-gray-800">Aulia (FST)</strong></p>
+            <p class="text-gray-400 text-[10px]">Hari ini, 12:44 WIB • 3 Item Lengkap</p>
+            </div>
+        </div>
+        </div>
+
+        <!-- Rating Section -->
+        <div class="p-5 bg-white rounded-2xl border border-pink-100 shadow-xs text-center space-y-3">
+        <h3 class="text-sm font-extrabold text-gray-900">Bagaimana rasa jajanannya?</h3>
+        <p class="text-xs text-gray-500">Penilaianmu bikin UMKM kantin makin berkah</p>
+
+        <!-- 5 Stars -->
+        <div class="flex items-center justify-center gap-2 text-2xl text-amber-400 py-1">
+            <button class="hover:scale-125 transition">⭐</button>
+            <button class="hover:scale-125 transition">⭐</button>
+            <button class="hover:scale-125 transition">⭐</button>
+            <button class="hover:scale-125 transition">⭐</button>
+            <button class="hover:scale-125 transition">⭐</button>
+        </div>
+
+        <!-- Quick Feedback Pills -->
+        <div class="flex flex-wrap items-center justify-center gap-1.5 pt-2">
+            <span class="px-3 py-1 bg-brand-50 text-brand-600 rounded-full text-xs font-semibold border border-brand-200">Enak Banget 🔥</span>
+            <span class="px-3 py-1 bg-brand-50 text-brand-600 rounded-full text-xs font-semibold border border-brand-200">Pengantaran Cepat ⚡</span>
+            <span class="px-3 py-1 bg-pink-50 text-gray-700 rounded-full text-xs font-medium">Porsi Pas 👍</span>
+            <span class="px-3 py-1 bg-pink-50 text-gray-700 rounded-full text-xs font-medium">Kemasan Rapi 📦</span>
+        </div>
+
+        <!-- Comment Box -->
+        <textarea 
+            rows="2" 
+            placeholder="Tulis ucapan terima kasih untuk Bu Sri & Kurir..." 
+            class="w-full p-3 rounded-xl border border-pink-100 text-xs focus:ring-2 focus:ring-brand-400 focus:outline-none placeholder:text-gray-400"
+        ></textarea>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="space-y-2 pt-2">
+        <a href="index.html" class="block w-full py-3.5 bg-brand-500 hover:bg-brand-600 text-white rounded-2xl font-bold text-xs text-center shadow-md transition transform active:scale-95">
+            Konfirmasi Pesanan Selesai
+        </a>
+        <a href="index.html" class="block w-full py-3 bg-white border border-pink-200 hover:bg-pink-50 text-brand-600 rounded-2xl font-bold text-xs text-center transition">
+            Pesan Lagi Menu Ini
+        </a>
+        </div>
+
+    </div>
+    <script>lucide.createIcons();</script>
+</body>
+</html>

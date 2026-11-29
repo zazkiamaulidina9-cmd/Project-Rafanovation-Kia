@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Menu - Dimsum Mentai</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+        theme: {
+            extend: {
+            fontFamily: { sans: ['"Plus Jakarta Sans"', 'sans-serif'] },
+            colors: {
+                brand: { 50: '#fff0f3', 100: '#ffe3e8', 200: '#ffccd5', 300: '#ffa3b5', 400: '#ff8fa3', 500: '#f76a87', 600: '#e04164' },
+                surface: { bg: '#FFF9FA', dark: '#2B2D42' }
+            }
+            }
+        }
+        }
+    </script>
+    </head>
+    <body class="bg-[#FFF9FA] text-[#2B2D42] font-sans antialiased min-h-screen pb-28">
+
+    <div class="max-w-md mx-auto min-h-screen bg-[#FFF9FA] shadow-xl relative">
+        
+        <!-- Floating Top Actions -->
+        <div class="absolute top-4 left-4 right-4 z-20 flex items-center justify-between">
+        <a href="index.html" class="w-10 h-10 rounded-full bg-white/85 backdrop-blur-md flex items-center justify-center text-gray-800 shadow-sm hover:bg-white transition active:scale-95">
+            <i data-lucide="chevron-left" class="w-5 h-5"></i>
+        </a>
+        <div class="flex items-center gap-2">
+            <button class="w-10 h-10 rounded-full bg-white/85 backdrop-blur-md flex items-center justify-center text-gray-800 shadow-sm hover:bg-white transition">
+            <i data-lucide="share-2" class="w-4 h-4"></i>
+            </button>
+            <button class="w-10 h-10 rounded-full bg-white/85 backdrop-blur-md flex items-center justify-center text-brand-500 shadow-sm hover:bg-white transition">
+            <i data-lucide="heart" class="w-4 h-4 fill-brand-500"></i>
+            </button>
+        </div>
+        </div>
+
+        <!-- Hero Image & Stand Info -->
+        <div class="relative w-full h-72 bg-pink-100">
+        <img 
+            src="https://images.unsplash.com/photo-1496116218417-1a781b1c416c?auto=format&fit=crop&w=800&q=80" 
+            alt="Dimsum Mentai" 
+            class="w-full h-full object-cover" 
+        />
+        <div class="absolute bottom-3 left-4 right-4 flex items-center justify-between">
+            <span class="px-2.5 py-1 bg-emerald-500/95 backdrop-blur-xs text-white text-[11px] font-bold rounded-lg shadow-sm flex items-center gap-1.5">
+            <span class="w-2 h-2 rounded-full bg-white animate-pulse"></span> 100% Halal & Fresh
+            </span>
+            <span class="px-2.5 py-1 bg-black/60 backdrop-blur-xs text-white text-[11px] font-semibold rounded-lg flex items-center gap-1">
+            <i data-lucide="utensils" class="w-3.5 h-3.5"></i> Kantin Dimsum Nyonya (Stand 03)
+            </span>
+        </div>
+        </div>
+
+        <!-- Main Content -->
+        <main class="px-5 pt-4 space-y-5">
+        
+        <!-- Title & Price -->
+        <section class="border-b border-pink-100 pb-4">
+            <div class="flex items-center justify-between">
+            <h2 class="text-xl font-extrabold text-gray-900">Dimsum Mentai (4 pcs)</h2>
+            <span class="text-xs font-bold text-gray-800 bg-pink-100 px-2.5 py-1 rounded-lg">⭐ 4.9 (95+)</span>
+            </div>
+            <div class="flex items-center gap-2 mt-1.5">
+            <span class="text-xl font-black text-brand-500">Rp 18.000</span>
+            <span class="text-xs text-gray-400 line-through">Rp 22.000</span>
+            <span class="text-[10px] font-bold text-rose-600 bg-rose-50 px-2 py-0.5 rounded-md">Hemat 18%</span>
+            <span class="text-[11px] text-gray-500 ml-auto flex items-center gap-1">
+                <i data-lucide="clock" class="w-3.5 h-3.5 text-brand-400"></i> ~10-15 mnt
+            </span>
+            </div>
+            <p class="text-xs text-gray-600 mt-2.5 leading-relaxed">
+            Dimsum olahan ayam & udang lembut bertekstur padat dengan siraman saus mentai gurih creamy yang dibakar (torched) wangi, ditambah taburan tobiko krispi dan nori. Porsi pas buat ganjel perut di sela praktikum!
+            </p>
+        </section>
+
+        <!-- Pilihan Saus & Tingkat Pedas (Wajib) -->
+        <section class="space-y-2">
+            <div class="flex items-center justify-between">
+            <h4 class="text-xs font-bold text-gray-900">Pilihan Saus & Pedas</h4>
+            <span class="text-[10px] font-bold text-brand-500 bg-pink-50 px-2 py-0.5 rounded uppercase">Wajib</span>
+            </div>
+            <div class="space-y-2 text-xs">
+            <label class="p-3 border border-brand-400 bg-pink-50/60 rounded-xl font-semibold text-gray-900 flex items-center justify-between cursor-pointer">
+                <div>
+                <p class="flex items-center gap-1.5"><span>🔥</span> Pedas Sedang (Best Seller)</p>
+                <p class="text-[10px] text-gray-500 font-normal mt-0.5">Torched mayo signature & racikan cabai segar</p>
+                </div>
+                <input type="radio" name="spicy" checked class="accent-brand-500 w-4 h-4" />
+            </label>
+            <label class="p-3 border border-pink-100 bg-white rounded-xl font-medium text-gray-700 flex items-center justify-between cursor-pointer hover:border-brand-200">
+                <div>
+                <p class="flex items-center gap-1.5"><span>🌶️🌶️</span> Extra Spicy Mentai</p>
+                <p class="text-[10px] text-gray-500 font-normal mt-0.5">Cabai giling mantap, bikin melek saat kuliah</p>
+                </div>
+                <input type="radio" name="spicy" class="accent-brand-500 w-4 h-4" />
+            </label>
+            <label class="p-3 border border-pink-100 bg-white rounded-xl font-medium text-gray-700 flex items-center justify-between cursor-pointer hover:border-brand-200">
+                <div>
+                <p class="flex items-center gap-1.5"><span>🧀</span> Saus Original Gurih (Tidak Pedas)</p>
+                <p class="text-[10px] text-gray-500 font-normal mt-0.5">Krim lembut ramah lambung</p>
+                </div>
+                <input type="radio" name="spicy" class="accent-brand-500 w-4 h-4" />
+            </label>
+            </div>
+        </section>
+
+        <!-- Pilihan Ukuran Porsi -->
+        <section class="space-y-2">
+            <h4 class="text-xs font-bold text-gray-900">Ukuran Porsi</h4>
+            <div class="grid grid-cols-2 gap-2 text-xs">
+            <label class="p-3 border border-brand-400 bg-pink-50/60 rounded-xl font-semibold text-gray-900 flex items-center justify-between cursor-pointer">
+                <div>
+                <p class="leading-tight">Box Reguler (4 pcs)</p>
+                <span class="text-[10px] text-brand-600 font-medium">Rp 18.000</span>
+                </div>
+                <input type="radio" name="portion" checked class="accent-brand-500" />
+            </label>
+            <label class="p-3 border border-pink-100 bg-white rounded-xl font-medium text-gray-700 flex items-center justify-between cursor-pointer hover:border-brand-200">
+                <div>
+                <p class="leading-tight">Box Party (8 pcs)</p>
+                <span class="text-[10px] text-gray-500 font-medium">+Rp 16.000</span>
+                </div>
+                <input type="radio" name="portion" class="accent-brand-500" />
+            </label>
+            </div>
+        </section>
+
+        <!-- Topping Tambahan (Opsional) -->
+        <section class="space-y-2">
+            <h4 class="text-xs font-bold text-gray-900">Topping Tambahan (Opsional)</h4>
+            <div class="space-y-1.5 text-xs">
+            <label class="flex items-center justify-between p-3 bg-white border border-pink-100 rounded-xl cursor-pointer hover:border-brand-200">
+                <span class="text-gray-700">+ Extra Tobiko Crispy Melimpah</span>
+                <span class="font-bold text-brand-500">+Rp 3.000</span>
+            </label>
+            <label class="flex items-center justify-between p-3 bg-white border border-pink-100 rounded-xl cursor-pointer hover:border-brand-200">
+                <span class="text-gray-700">+ Mozzarella Melt Torched</span>
+                <span class="font-bold text-brand-500">+Rp 4.000</span>
+            </label>
+            <label class="flex items-center justify-between p-3 bg-white border border-pink-100 rounded-xl cursor-pointer hover:border-brand-200">
+                <span class="text-gray-700">+ Rumput Laut Nori Flakes</span>
+                <span class="font-bold text-brand-500">+Rp 2.000</span>
+            </label>
+            </div>
+        </section>
+
+        <!-- Catatan Khusus Dapur -->
+        <section class="space-y-1.5">
+            <h4 class="text-xs font-bold text-gray-900">Catatan Khusus Penjual</h4>
+            <input 
+            type="text" 
+            placeholder="Contoh: Saus mentai dibakar agak garing, minta sumpit 2 pasang..." 
+            class="w-full p-3 bg-white border border-pink-100 rounded-xl text-xs placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-brand-400" 
+            />
+        </section>
+
+        </main>
+
+        <!-- Sticky Bottom Bar -->
+        <div class="fixed bottom-0 left-0 right-0 z-40 bg-white border-t border-pink-100 p-4 max-w-md mx-auto flex items-center gap-3">
+        <div class="flex items-center border border-gray-200 rounded-xl p-1 bg-gray-50">
+            <button class="w-8 h-8 rounded-lg bg-white shadow-xs font-bold text-gray-700 hover:bg-gray-100 active:scale-90 transition">-</button>
+            <span class="w-8 text-center text-xs font-bold text-gray-900">1</span>
+            <button class="w-8 h-8 rounded-lg bg-white shadow-xs font-bold text-brand-500 hover:bg-gray-100 active:scale-90 transition">+</button>
+        </div>
+        <a 
+            href="cart.html" 
+            class="flex-1 py-3.5 bg-brand-500 hover:bg-brand-600 text-white rounded-xl font-bold text-xs text-center shadow-md transition transform active:scale-95 flex items-center justify-center gap-2"
+        >
+            <i data-lucide="shopping-bag" class="w-4 h-4"></i>
+            <span>Tambah ke Keranjang • Rp 18.000</span>
+        </a>
+        </div>
+
+    </div>
+
+    <script>lucide.createIcons();</script>
+</body>
+</html>

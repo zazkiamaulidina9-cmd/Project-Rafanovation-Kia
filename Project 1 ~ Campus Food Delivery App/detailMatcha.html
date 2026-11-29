@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Menu - Matcha Latte Dingin</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+        theme: {
+            extend: {
+            fontFamily: { sans: ['"Plus Jakarta Sans"', 'sans-serif'] },
+            colors: {
+                brand: { 50: '#fff0f3', 100: '#ffe3e8', 200: '#ffccd5', 300: '#ffa3b5', 400: '#ff8fa3', 500: '#f76a87', 600: '#e04164' },
+                surface: { bg: '#FFF9FA', dark: '#2B2D42' }
+            }
+            }
+        }
+        }
+    </script>
+    </head>
+    <body class="bg-[#FFF9FA] text-[#2B2D42] font-sans antialiased min-h-screen pb-28">
+
+    <div class="max-w-md mx-auto min-h-screen bg-[#FFF9FA] shadow-xl relative">
+        
+        <!-- Floating Top Actions -->
+        <div class="absolute top-4 left-4 right-4 z-20 flex items-center justify-between">
+        <a href="index.html" class="w-10 h-10 rounded-full bg-white/85 backdrop-blur-md flex items-center justify-center text-gray-800 shadow-sm hover:bg-white transition active:scale-95">
+            <i data-lucide="chevron-left" class="w-5 h-5"></i>
+        </a>
+        <div class="flex items-center gap-2">
+            <button class="w-10 h-10 rounded-full bg-white/85 backdrop-blur-md flex items-center justify-center text-gray-800 shadow-sm hover:bg-white transition">
+            <i data-lucide="share-2" class="w-4 h-4"></i>
+            </button>
+            <button class="w-10 h-10 rounded-full bg-white/85 backdrop-blur-md flex items-center justify-center text-brand-500 shadow-sm hover:bg-white transition">
+            <i data-lucide="heart" class="w-4 h-4 fill-brand-500"></i>
+            </button>
+        </div>
+        </div>
+
+        <!-- Hero Image & Badge -->
+        <div class="relative w-full h-72 bg-emerald-50">
+        <img 
+            src="https://images.unsplash.com/photo-1536256263959-770b48d82b0a?auto=format&fit=crop&w=800&q=80" 
+            alt="Matcha Latte Dingin" 
+            class="w-full h-full object-cover" 
+        />
+        <div class="absolute bottom-3 left-4 right-4 flex items-center justify-between">
+            <span class="px-2.5 py-1 bg-emerald-600/95 backdrop-blur-xs text-white text-[11px] font-bold rounded-lg shadow-sm flex items-center gap-1.5">
+            <i data-lucide="leaf" class="w-3.5 h-3.5"></i> 100% Uji Kyoto Matcha
+            </span>
+            <span class="px-2.5 py-1 bg-black/60 backdrop-blur-xs text-white text-[11px] font-semibold rounded-lg flex items-center gap-1">
+            <i data-lucide="store" class="w-3.5 h-3.5"></i> Kantin Kopi Kita (Rektorat Lt. 1)
+            </span>
+        </div>
+        </div>
+
+        <!-- Main Content -->
+        <main class="px-5 pt-4 space-y-5">
+        
+        <!-- Title & Price Info -->
+        <section class="border-b border-pink-100 pb-4">
+            <div class="flex items-center justify-between">
+            <h2 class="text-xl font-extrabold text-gray-900">Matcha Latte Dingin</h2>
+            <span class="text-xs font-bold text-gray-800 bg-emerald-50 text-emerald-700 border border-emerald-100 px-2.5 py-1 rounded-lg">⭐ 4.7 (80+)</span>
+            </div>
+            <div class="flex items-center gap-2 mt-1.5">
+            <span class="text-xl font-black text-brand-500">Rp 16.000</span>
+            <span class="text-xs text-gray-400 line-through">Rp 20.000</span>
+            <span class="text-[10px] font-bold text-rose-600 bg-rose-50 px-2 py-0.5 rounded-md">Diskon 20%</span>
+            <span class="text-[11px] text-gray-500 ml-auto flex items-center gap-1">
+                <i data-lucide="zap" class="w-3.5 h-3.5 text-amber-500"></i> ~5 mnt siap
+            </span>
+            </div>
+            <p class="text-xs text-gray-600 mt-2.5 leading-relaxed">
+            Matcha murni Uji grade blend dipadukan dengan fresh milk creamy dingin menyegarkan. Aroma teh hijau autentik yang menenangkan pikiran dan bikin fokus selama kelas kuliah berlangsung.
+            </p>
+        </section>
+
+        <!-- Pilihan Susu (Wajib) -->
+        <section class="space-y-2">
+            <div class="flex items-center justify-between">
+            <h4 class="text-xs font-bold text-gray-900">Pilihan Susu</h4>
+            <span class="text-[10px] font-bold text-brand-500 bg-pink-50 px-2 py-0.5 rounded uppercase">Wajib</span>
+            </div>
+            <div class="space-y-2 text-xs">
+            <label class="p-3 border border-brand-400 bg-pink-50/60 rounded-xl font-semibold text-gray-900 flex items-center justify-between cursor-pointer">
+                <div class="flex items-center gap-2">
+                <span class="text-sm">🥛</span> Fresh Milk Reguler (Creamy Standar)
+                </div>
+                <div class="flex items-center gap-2">
+                <span class="text-[11px] text-gray-500">Gratis</span>
+                <input type="radio" name="milk" checked class="accent-brand-500 w-4 h-4" />
+                </div>
+            </label>
+            <label class="p-3 border border-pink-100 bg-white rounded-xl font-medium text-gray-700 flex items-center justify-between cursor-pointer hover:border-brand-200">
+                <div>
+                <p class="flex items-center gap-2 font-semibold text-gray-900">
+                    <span class="text-sm">🌾</span> Oat Milk Premium (Plant-based)
+                </p>
+                <p class="text-[10px] text-emerald-600 font-medium pl-6">Gurih alami & rendah kalori</p>
+                </div>
+                <div class="flex items-center gap-2">
+                <span class="text-[11px] font-bold text-brand-500">+Rp 4.000</span>
+                <input type="radio" name="milk" class="accent-brand-500 w-4 h-4" />
+                </div>
+            </label>
+            <label class="p-3 border border-pink-100 bg-white rounded-xl font-medium text-gray-700 flex items-center justify-between cursor-pointer hover:border-brand-200">
+                <div class="flex items-center gap-2">
+                <span class="text-sm">🥛</span> Low Fat Milk
+                </div>
+                <div class="flex items-center gap-2">
+                <span class="text-[11px] font-bold text-brand-500">+Rp 2.000</span>
+                <input type="radio" name="milk" class="accent-brand-500 w-4 h-4" />
+                </div>
+            </label>
+            </div>
+        </section>
+
+        <!-- Tingkat Manis & Es -->
+        <section class="grid grid-cols-2 gap-3 text-xs">
+            <!-- Manis -->
+            <div class="space-y-1.5">
+            <h4 class="font-bold text-gray-900">Tingkat Manis</h4>
+            <select class="w-full p-2.5 bg-white border border-pink-100 rounded-xl font-medium text-gray-700 focus:outline-none focus:ring-2 focus:ring-brand-400">
+                <option selected>Normal 100%</option>
+                <option>Less Sugar 50%</option>
+                <option>Sedikit 25%</option>
+                <option>No Added Sugar (0%)</option>
+            </select>
+            </div>
+            <!-- Es -->
+            <div class="space-y-1.5">
+            <h4 class="font-bold text-gray-900">Level Dingin / Es</h4>
+            <select class="w-full p-2.5 bg-white border border-pink-100 rounded-xl font-medium text-gray-700 focus:outline-none focus:ring-2 focus:ring-brand-400">
+                <option selected>Normal Ice</option>
+                <option>Less Ice</option>
+                <option>No Ice (+Rp 1.000)</option>
+            </select>
+            </div>
+        </section>
+
+        <!-- Extra Topping (Opsional) -->
+        <section class="space-y-2">
+            <h4 class="text-xs font-bold text-gray-900">Extra Topping (Opsional)</h4>
+            <div class="space-y-1.5 text-xs">
+            <label class="flex items-center justify-between p-3 bg-white border border-pink-100 rounded-xl cursor-pointer hover:border-brand-200">
+                <span class="text-gray-700">+ Cream Cheese Foam Gurih</span>
+                <span class="font-bold text-brand-500">+Rp 4.000</span>
+            </label>
+            <label class="flex items-center justify-between p-3 bg-white border border-pink-100 rounded-xl cursor-pointer hover:border-brand-200">
+                <span class="text-gray-700">+ Boba Brown Sugar</span>
+                <span class="font-bold text-brand-500">+Rp 3.000</span>
+            </label>
+            <label class="flex items-center justify-between p-3 bg-white border border-pink-100 rounded-xl cursor-pointer hover:border-brand-200">
+                <span class="text-gray-700">+ Grass Jelly Lembut</span>
+                <span class="font-bold text-brand-500">+Rp 2.500</span>
+            </label>
+            </div>
+        </section>
+
+        <!-- Metode Serah Terima -->
+        <section class="space-y-2">
+            <h4 class="text-xs font-bold text-gray-900">Metode Pengambilan</h4>
+            <div class="grid grid-cols-2 gap-2 text-xs">
+            <label class="p-3 border border-brand-400 bg-pink-50/60 rounded-xl font-semibold text-gray-900 flex items-center justify-between cursor-pointer">
+                <div class="flex items-center gap-2">
+                <i data-lucide="bike" class="w-4 h-4 text-brand-500"></i>
+                <span>Antar ke Gedung</span>
+                </div>
+                <input type="radio" name="pickup" checked class="accent-brand-500" />
+            </label>
+            <label class="p-3 border border-pink-100 bg-white rounded-xl font-medium text-gray-700 flex items-center justify-between cursor-pointer hover:border-brand-200">
+                <div class="flex items-center gap-2">
+                <i data-lucide="store" class="w-4 h-4 text-gray-400"></i>
+                <span>Ambil Mandiri</span>
+                </div>
+                <input type="radio" name="pickup" class="accent-brand-500" />
+            </label>
+            </div>
+        </section>
+
+        <!-- Catatan Barista -->
+        <section class="space-y-1.5">
+            <h4 class="text-xs font-bold text-gray-900">Catatan untuk Barista</h4>
+            <input 
+            type="text" 
+            placeholder="Contoh: Pisahkan esnya ya kak, sedotan ramah lingkungan..." 
+            class="w-full p-3 bg-white border border-pink-100 rounded-xl text-xs placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-brand-400" 
+            />
+        </section>
+
+        </main>
+
+        <!-- Sticky Bottom Bar -->
+        <div class="fixed bottom-0 left-0 right-0 z-40 bg-white border-t border-pink-100 p-4 max-w-md mx-auto flex items-center gap-3">
+        <div class="flex items-center border border-gray-200 rounded-xl p-1 bg-gray-50">
+            <button class="w-8 h-8 rounded-lg bg-white shadow-xs font-bold text-gray-700 hover:bg-gray-100 active:scale-90 transition">-</button>
+            <span class="w-8 text-center text-xs font-bold text-gray-900">1</span>
+            <button class="w-8 h-8 rounded-lg bg-white shadow-xs font-bold text-brand-500 hover:bg-gray-100 active:scale-90 transition">+</button>
+        </div>
+        <a 
+            href="cart.html" 
+            class="flex-1 py-3.5 bg-brand-500 hover:bg-brand-600 text-white rounded-xl font-bold text-xs text-center shadow-md transition transform active:scale-95 flex items-center justify-center gap-2"
+        >
+            <i data-lucide="shopping-bag" class="w-4 h-4"></i>
+            <span>Tambah ke Keranjang • Rp 16.000</span>
+        </a>
+        </div>
+
+    </div>
+
+    <script>lucide.createIcons();</script>
+</body>
+</html>
